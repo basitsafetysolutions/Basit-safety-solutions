@@ -1,0 +1,6 @@
+{
+  "name": "Basit Safety Solutions",
+  "description": "Official B2B Mobile App for Basit Safety Solutions - Lahore's premier supplier of Fire Fighting Equipment, Fire Alarms, PPE & Industrial Safety Gear.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
